@@ -1,0 +1,4 @@
+interface:
+  display_name: "������ ��ᨢ�"
+  short_description: "������ �⠯�� ���㠫쭮�� � ���ࠪ⨢���� ���襭��"
+  default_prompt: "������ ��ᨢ� � �ᯮ��� $make-it-beautiful"
