@@ -1,9 +1,9 @@
 ---
 name: make-website-beautiful
-description: Use when the user says "ᤥ��� ᠩ� ��ᨢ��", "���� ���譨� ��� ᠩ�", "make this website prettier", or explicitly requests a visual-only website polish. Audit the existing visual design, create a detailed project-specific improvement prompt, execute it, and visually verify the result. Preserve functionality, content, business logic, and navigation. For broader UX, SEO, architecture, or performance improvement, use the corresponding broader workflow instead.
+description: Use when the user says "сделай сайт красивее", "улучши внешний вид сайта", "make this website prettier", or explicitly requests a visual-only website polish. Audit the existing visual design, create a detailed project-specific improvement prompt, execute it, and visually verify the result. Preserve functionality, content, business logic, and navigation. For broader UX, SEO, architecture, or performance improvement, use the corresponding broader workflow instead.
 ---
 
-# ������ ᠩ� ��ᨢ��
+# Сделай сайт красивее
 
 Improve an existing website's visual quality, craftsmanship, and coherence without turning it into another product. Excellent results should look intentionally designed and distinctive, not generically decorated.
 

@@ -1,9 +1,9 @@
 ---
 name: make-website-better
-description: "Perform a comprehensive website audit, write a detailed project-specific improvement prompt, implement it, and verify usability, visual design, responsiveness, performance and functionality. Trigger: <ᤥ��� ᠩ� ����>, <���� ᠩ�>, or an explicit request for comprehensive website improvement. For purely visual requests use make-website-beautiful instead."
+description: "Perform a comprehensive website audit, write a detailed project-specific improvement prompt, implement it, and verify usability, visual design, responsiveness, performance and functionality. Trigger: «сделай сайт лучше», «улучши сайт», or an explicit request for comprehensive website improvement. For purely visual requests use make-website-beautiful instead."
 ---
 
-# Make the website better - audit, prompt, execute, verify
+# Make the website better — audit, prompt, execute, verify
 
 The outcome is an observably better working website, not a generic critique or a cosmetic facelift. Keep the product, approved brand, actual data and business logic recognizable; prioritize ease of use and real reliability, then aesthetics and speed. Do not silently change business rules, prices, integrations, legal statements, payment flows, permissions, analytics, user content or deployment configuration. Do not publish without separate authorization.
 

@@ -1,4 +1,4 @@
 interface:
-  display_name: "������ ��ᨢ�"
-  short_description: "������ �⠯�� ���㠫쭮�� � ���ࠪ⨢���� ���襭��"
-  default_prompt: "������ ��ᨢ� � �ᯮ��� $make-it-beautiful"
+  display_name: "Сделай красиво"
+  short_description: "Десять этапов визуального и интерактивного улучшения"
+  default_prompt: "Сделай красиво и используй $make-it-beautiful"
